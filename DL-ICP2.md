@@ -58,4 +58,4 @@ Output:
  
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/DL-ICP2/Task5_output.PNG)
 
-From the above we have implemented our own functional API with 3 hidden layers and can see the accuracy loss and  accuracy of the training data and validation data
+From the above we have implemented our own functional API with 3 hidden layers and can see the accuracy loss and  accuracy of the training data and validation data.
