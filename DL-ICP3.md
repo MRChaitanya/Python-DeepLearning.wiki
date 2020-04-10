@@ -24,4 +24,21 @@ With the help of embedding layer we had fit the data and visualized loss and acc
 
 
 Task 4:
+
+Task 5: Bonus Question
+
+To predict the data and plot accuracy and loss using the tensor board.
+We have imported tensor board and plotted the scalars for the newsgroups dataset.
+ 
+
+  
+
+
+
+Below is the accuracy for training and validation data.
+ 
+
+Below is the loss for the training and validation data.
+ 
+
  
