@@ -34,48 +34,38 @@ With the available data, we have visualized the following:
  
 
 
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_4.PNG
-
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_4.PNG)
  
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_5.PNG
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_5.PNG)
 
 From the above we cannot infer everything clearly.
 So, we have extracted the top 5 cities with most number of accidents.
  
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_6.PNG
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_4.PNG)
 
 The next thing we done is to find the what kind of weather conditions are influencing the accidents.
 
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_7.PNG
+![]https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_7.PNG
  
 We have observed the following:
  
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_8.PNG
+![]https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_8.PNG
 
 Next we have found the correlation between the features and accident cause; if the correlation coefficient is high, it means that it is the most affecting factor for the cause of accident.
 
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_9.PNG 
+![]https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_9.PNG 
 
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_10.PNG
+![]https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_10.PNG
 
-https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_11.PNG
-
- 
+![]https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_11.PNG
 
  
-
-
-
-
-
 
 
 
 for Increment 2:
 
 Classify the data and predict the factors and severity affecting accidents and if possible to display the analysis dynamically by developing a website.
-
-
 
 
  Languages and Libraries:
