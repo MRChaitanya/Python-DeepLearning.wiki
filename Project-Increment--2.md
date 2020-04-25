@@ -42,11 +42,14 @@ We are dropping, many of the features which are of no correlation from which we 
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/6.PNG)
 
  
-![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/7.PNG)
 We had mapped the Boolean values or binomial values to 0 or 1.
  
-![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/8.PNG)
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/7.PNG)
+
 We had classified the model using Naïve-Bayes classification model since we need to assume the features are to be independent.
+
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/8.PNG)
+
  ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/9.PNG)
 We got the accuracy of 60.72%. Is this enough? Surely, we need to increase the accuracy of the model.
 We have taken the top 5 correlated variables that are effecting the accident probability.
