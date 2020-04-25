@@ -58,10 +58,10 @@ We have taken the top 5 correlated variables that are effecting the accident pro
 We can infer that Severity, End_Lat, Junction, Wind_Chill, Distance are those features.
 We had plotted those factors and represented graphically how they are related using matplotlib.
  
+Below are those visualizations.
 
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/11.PNG)
 
-Below are those visualizations.
 
  
  
