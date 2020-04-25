@@ -1,4 +1,4 @@
-                                                                  Increment - 2
+                                                      Increment - 2
 
 Team(10) Members and Contribution:
 Sai Rohith Guntupally – 8  (30%)
