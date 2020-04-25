@@ -39,6 +39,8 @@ Below are the top 5 states which has most number of accidents.
 
 
 We are dropping, many of the features which are of no correlation from which we need to predict.
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/6.PNG)
+
  
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/7.PNG)
 We had mapped the Boolean values or binomial values to 0 or 1.
