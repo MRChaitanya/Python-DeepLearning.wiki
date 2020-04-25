@@ -26,16 +26,16 @@ If the severity value is very low (1) the accident probability is 0 else 1.
  
 
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/3.PNG)
+
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/4.PNG)
+
  
 
 Below are the top 5 states which has most number of accidents.
  
 
-
-
-![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/4.PNG)
-
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/5.PNG)
+
 
 
 We are dropping, many of the features which are of no correlation from which we need to predict.
