@@ -6,7 +6,7 @@
 2.	Chaitanya Mallepudi (14) 
 3.	Madhu Varma Rudraraju (20) 
 
-**Project title: **
+**Project title**
 
 Accident Prediction (A country wide traffic accident dataset in united states.) 
 
