@@ -1,10 +1,11 @@
-Python/DL Project Proposal
+                           # Python/DL Project Final Report
 
 
 Team 10:
-1.	Sai Rohith Guntupally (8) – (33.3%)
-2.	Chaitanya Mallepudi (14) – (33.3%)
-3.	Madhu Varma Rudraraju (20) – (33.3%)
+1.	Sai Rohith Guntupally (8) 
+2.	Chaitanya Mallepudi (14) 
+3.	Madhu Varma Rudraraju (20) 
+
 Goals and Objectives:  
 
 Since road accidents is one of the major concerns in the United States, we would like to analyze and discover what are the causes for accidents such as the impact of precipitation or other environmental factors.
@@ -132,16 +133,45 @@ Below are those visualizations.
 
 
 
-
-
-
-
-
 Now the next thing we need to do is to increase the accuracy of the model. So let us pass the model to neural network using sequential model.
 
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/13.PNG) 
 We can see the accuracy increased to 99%.
 
+
+
+
+Increment 3:
+Since the accuracy is 99%, we need to see whether the train data is overfitted or not.
+So, we are using some ensembling and boosting techniques to make sure the variance is low despite of complexity of model and the coefficients of correlated and non-correlated features are evenly distributed. 
+ 
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/1.PNG)
+
+With the help of correlation matrix, do the pre-processing for better performance of the model.
+ 
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/2.PNG)
+ 
+
+Fit the model using Extra Tree Regressor to have the low variance for the high complex model and better performance of the model. We can also use random forest, but extra tree regressor have the simple calculations.
+ 
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/3.PNG)
+
+We have tried to boost the model using the boosting techniques using the pycaret which is a open source module and improved the mean and SD using predefined automated functions and adjusts the weights of the related and non correlated features.
+ 
+
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/4.PNG) 
+
+Then we had built the sequential model using the keras library and predicted the output and saved the model.
+ 
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/5.PNG)
+ 
+Since we got very high train and validation accuracy. Our deep learning model which predicts accuracy is ready. Now we can save the model and test the model with test data.
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/7.PNG)
+ 
+Here we got the accuracy of 99.97% which gives very high accurate output.
+
+Conclusion:
+Hence, we have developed a Deep learning model which predicts the probability of accident with very high accuracy and made sure that the result is not from the overfitted model.
 
 
  Languages and Libraries:
@@ -150,12 +180,23 @@ We can see the accuracy increased to 99%.
 -	Ski-kit learn
 -	Numpy
 -	Pandas.
+-	Keras
 
 Software and platforms:
 -	Jupyter Notebooks
 -	Google colab.
--       Pycharm Professional
+-	Pycharm Professional.
+
+
+Github Link: 
+https://github.com/MRChaitanya/PythonDeepLearning/tree/master/project
+Increment -1
+https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--1
+Increment -2 
+https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--2
 
 References:
 https://www.kaggle.com/us-accidents
-
+https://pycaret.org/
+https://stackoverflow.com/
+https://www.tensorflow.org/api_docs/python/tf/keras/Model
