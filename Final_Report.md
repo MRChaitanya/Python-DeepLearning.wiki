@@ -67,6 +67,8 @@ Next we have found the correlation between the features and accident cause; if t
 
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_11.PNG)
 
+**Increment 2**
+
  We have taken the accidents data set from kaggle , Done pre-processing, predict the accident probability using regression, done binomial classification, passed the model to neural network to improve the accuracy of the model and then build the model using keras and saved it, then predicted the probability using the model.
 
 Import the accident dataset and see the dtypes present in the dataset.
@@ -138,7 +140,7 @@ We can see the accuracy increased to 99%.
 
 
 
-Increment 3:
+**Increment 3:**
 
 Since the accuracy is 99%, we need to see whether the train data is overfitted or not.
 So, we are using some ensembling and boosting techniques to make sure the variance is low despite of complexity of model and the coefficients of correlated and non-correlated features are evenly distributed. 
@@ -169,11 +171,13 @@ Since we got very high train and validation accuracy. Our deep learning model wh
  
 Here we got the accuracy of 99.97% which gives very high accurate output.
 
-Conclusion:
+**Conclusion:**
+
 Hence, we have developed a Deep learning model which predicts the probability of accident with very high accuracy and made sure that the result is not from the overfitted model.
 
 
- Languages and Libraries:
+ **Languages and Libraries:**
+
 -	Python
 -	Matplotib
 -	Ski-kit learn
@@ -181,24 +185,26 @@ Hence, we have developed a Deep learning model which predicts the probability of
 -	Pandas.
 -	Keras
 
-Software and platforms:
+**Software and platforms:**
+
 -	Jupyter Notebooks
 -	Google colab.
 -	Pycharm Professional.
 
 
-Github Link: 
+**Github Link: **
+
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Final_Report
 
-Increment -1
+**Increment -1**
 
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--1
 
-Increment -2 
+**Increment -2 **
 
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--2
 
-References:
+**References:**
 
 https://www.kaggle.com/us-accidents
 
