@@ -1,22 +1,22 @@
                            # Python/DL Project Final Report
 
 
-Team 10:
+**Team 10:**
 1.	Sai Rohith Guntupally (8) 
 2.	Chaitanya Mallepudi (14) 
 3.	Madhu Varma Rudraraju (20) 
 
-Goals and Objectives:  
+**Goals and Objectives:**  
 
 Since road accidents is one of the major concerns in the United States, we would like to analyze and discover what are the causes for accidents such as the impact of precipitation or other environmental factors.
 The main objective is to utilize the analysis and predict the probability of road accidents.
 
-Dataset Description:
+**Dataset Description:**
 
 This is a countrywide car accident dataset, which covers 49 states of the United States. The accident data are collected from February 2016 to December 2019, using several data providers, including two APIs that provide streaming traffic incident data. 
 These APIs broadcast traffic data captured by a variety of entities, such as the US and state departments of transportation, law enforcement agencies, traffic cameras, and traffic sensors within the road-networks. Currently, there are about 3.0 million accident records in this dataset.
 
-Approach:
+**Approach:**
 
 We are adding a column named accident probability based on severity of accident.
 When the severity is very low, probability is 0; else it is 1. 
@@ -24,7 +24,8 @@ We pre-processed the dataset and removed the unnecessary features..
 We calculated the accuracy of the model using Naïve-Bayes classification.
 We implemented Deep Learning techniques, and to get accurate results out of it we have chosen this approach.
 
-Increment – 1:
+**Increment – 1:**
+
 Loaded the dataset and familiarized the records in the dataset.
  
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_1.PNG)
@@ -40,7 +41,6 @@ After performing the EDA; we can see there are no null values in the respective 
 With the available data, we have visualized the following:
 1.	State wise accidents count
  
-
 
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-1/Data_4.PNG)
  
@@ -72,10 +72,7 @@ Next we have found the correlation between the features and accident cause; if t
 Import the accident dataset and see the dtypes present in the dataset.
 
  
-
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Project_Increment-2/1.PNG)
-
-
 
 
 Then as a part of pre-processing  remove the null values in the dataset.
@@ -142,6 +139,7 @@ We can see the accuracy increased to 99%.
 
 
 Increment 3:
+
 Since the accuracy is 99%, we need to see whether the train data is overfitted or not.
 So, we are using some ensembling and boosting techniques to make sure the variance is low despite of complexity of model and the coefficients of correlated and non-correlated features are evenly distributed. 
  
@@ -151,10 +149,11 @@ With the help of correlation matrix, do the pre-processing for better performanc
  
 ![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/2.PNG)
  
+![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/3.PNG)
 
 Fit the model using Extra Tree Regressor to have the low variance for the high complex model and better performance of the model. We can also use random forest, but extra tree regressor have the simple calculations.
  
-![](https://github.com/MRChaitanya/Python-DeepLearning/blob/master/project/Final_Project/3.PNG)
+
 
 We have tried to boost the model using the boosting techniques using the pycaret which is a open source module and improved the mean and SD using predefined automated functions and adjusts the weights of the related and non correlated features.
  
@@ -190,13 +189,21 @@ Software and platforms:
 
 Github Link: 
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Final_Report
+
 Increment -1
+
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--1
+
 Increment -2 
+
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--2
 
 References:
+
 https://www.kaggle.com/us-accidents
+
 https://pycaret.org/
+
 https://stackoverflow.com/
+
 https://www.tensorflow.org/api_docs/python/tf/keras/Model
