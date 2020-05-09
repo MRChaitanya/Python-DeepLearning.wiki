@@ -6,6 +6,11 @@
 2.	Chaitanya Mallepudi (14) 
 3.	Madhu Varma Rudraraju (20) 
 
+**Project title: **
+
+Accident Prediction (A country wide traffic accident dataset in united states.) 
+
+
 **Goals and Objectives:**  
 
 Since road accidents is one of the major concerns in the United States, we would like to analyze and discover what are the causes for accidents such as the impact of precipitation or other environmental factors.
