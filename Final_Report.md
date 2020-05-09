@@ -189,7 +189,7 @@ Software and platforms:
 
 
 Github Link: 
-https://github.com/MRChaitanya/PythonDeepLearning/tree/master/project
+https://github.com/MRChaitanya/Python-DeepLearning/wiki/Final_Report
 Increment -1
 https://github.com/MRChaitanya/Python-DeepLearning/wiki/Project-Increment--1
 Increment -2 
